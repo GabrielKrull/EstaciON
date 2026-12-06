@@ -47,7 +47,11 @@ Sistema de **gestão de estacionamento** para desktop, feito em Python com Tkint
 
 ### Opção 1: executável (Windows)
 
-Abra `dist/estacion/estacion.exe`. Não precisa instalar nada.
+1. Baixe o arquivo `estaciON-windows.zip` na página de [Releases](https://github.com/GabrielKrull/EstaciON/releases/latest).
+2. Extraia o `.zip` em uma pasta qualquer.
+3. Abra `estacion/estacion.exe`. Não precisa instalar nada.
+
+> Mantenha o `estacion.exe` junto da pasta `_internal`. O banco `estacionamento.db` é criado ao lado do executável no primeiro uso.
 
 ### Opção 2: pelo código-fonte
 
